@@ -9,3 +9,5 @@ A Storybook used to test how Chromatic handles GitHub merge queue builds, for
 - `.github/workflows/ci.yml` runs the required `check` job. On `merge_group` it waits
   `MERGE_QUEUE_HOLD_MINUTES` (a repository variable) so several pull requests can be queued at
   once. Cancel the run to release an entry early.
+
+The Chromatic CLI needs at least two commits, so this repository starts with a setup pull request.
