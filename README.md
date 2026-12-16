@@ -1,7 +1,7 @@
 # Merge queue test repository
 
 A Storybook used to test how Chromatic handles GitHub merge queue builds, for
-[chromaui/chromatic#12791](https://github.com/chromaui/chromatic/pull/12791).
+[chromaui/chromatic#12791](https://github.com/chromaui/chromatic/pull/12791). This is the public copy of a private test repository, for checking merge queues on public repositories. It uses the squash merge method.
 
 - `.github/workflows/chromatic.yml` runs Chromatic on pushes and on `merge_group`, against the
   Chromatic environment in the `CHROMATIC_INDEX_URL` secret, with the project token in
